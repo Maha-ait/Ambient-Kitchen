@@ -1,0 +1,29 @@
+# Gradle / Kotlin / Android Studio
+.gradle/
+.kotlin/
+.java-tmp/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.pyc
+training/.cache/
+training/exported_produce/
+training/.produce-venv/
+installer/__pycache__/
+
+# Local training / packaging artifacts
+installer-work/
+mobilenet-v2.tgz
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db

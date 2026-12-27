@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/history_root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical"
+    android:background="#101613">
+    <LinearLayout android:id="@+id/history_header" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/history_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/saved_scans" android:textSize="22sp" android:textColor="#FFFFFF" />
+        <TextView android:id="@+id/history_hint" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/history_hint" android:textSize="14sp" android:textColor="#CBE2D3"
+            android:layout_marginTop="8dp" />
+        <TextView android:id="@+id/history_page" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#CBE2D3"
+            android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" />
+        <Button android:id="@+id/history_back" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:layout_marginTop="8dp" android:text="@string/back_to_scanner" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <ListView android:id="@+id/history_list" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:dividerHeight="1dp"
+            android:divider="#334D40" android:clipToPadding="false" />
+        <TextView android:id="@+id/history_empty" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:gravity="center" android:padding="24dp"
+            android:text="@string/history_loading" android:textSize="16sp" android:textColor="#CBE2D3" />
+    </FrameLayout>
+    <Button android:id="@+id/history_retry" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginHorizontal="20dp"
+        android:text="@string/retry" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:paddingHorizontal="20dp" android:paddingTop="8dp">
+        <Button android:id="@+id/history_newer" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/newer_scans" />
+        <Button android:id="@+id/history_older" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginStart="8dp"
+            android:text="@string/older_scans" />
+    </LinearLayout>
+    <TextView android:id="@+id/history_storage" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:paddingHorizontal="20dp" android:paddingTop="8dp"
+        android:paddingBottom="16dp" android:textSize="12sp" android:textColor="#CBE2D3"
+        android:textIsSelectable="true" />
+</LinearLayout>

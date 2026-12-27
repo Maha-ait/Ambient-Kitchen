@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_title">Offline Retail Scanner</string>
+    <string name="aim_hint">Place one item inside the square</string>
+    <string name="dashboard">Dashboard address</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="waiting">Waiting for a scan</string>
+    <string name="camera_permission">Camera access is required. Tap to grant access or open app settings.</string>
+    <string name="retry_camera">Retry camera</string>
+    <string name="camera_unavailable">Camera unavailable. Close other camera apps and retry.</string>
+    <string name="dashboard_hint">ws://192.168.1.10:8765</string>
+    <string name="saved_scans">Saved scans</string>
+    <string name="history_hint">Stored on this phone. Tap a scan to see its details.</string>
+    <string name="history_empty">No scans saved yet. Return to the scanner to scan an item.</string>
+    <string name="history_loading">Loading saved scans…</string>
+    <string name="history_failed">Could not read saved scans. Tap Retry to try again.</string>
+    <string name="history_page">Page %1$d · %2$d saved scans</string>
+    <string name="back_to_scanner">Back to scanner</string>
+    <string name="newer_scans">Newer</string>
+    <string name="older_scans">Older</string>
+    <string name="retry">Retry</string>
+    <string name="history_produce">Produce · %1$d%% confidence</string>
+    <string name="history_barcode">Barcode</string>
+    <string name="history_pending">Awaiting delivery</string>
+    <string name="history_delivered">Delivered</string>
+    <string name="history_row_summary">%1$s\n%2$s · %3$s</string>
+    <string name="history_details">Event ID: %1$s\nSaved: %2$s\nDelivery: %3$s\n\n%4$s</string>
+    <string name="history_storage">Saved on this phone. Camera photos are not saved.</string>
+    <string name="history_show_details">Details</string>
+    <string name="history_hide_details">Hide details</string>
+    <string name="history_show_details_for">Show details for %1$s</string>
+    <string name="history_hide_details_for">Hide details for %1$s</string>
+    <string name="history_expanded">Expanded</string>
+    <string name="history_collapsed">Collapsed</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- User-configured numeric LAN addresses require a base rule. LocalEndpoint rejects
+         public addresses, DNS names and credentials. Use wss:// on untrusted networks. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

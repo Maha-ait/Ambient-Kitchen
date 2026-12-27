@@ -1,0 +1,7 @@
+tensorflow==2.16.2
+tf-keras==2.16.0
+numpy==1.26.4
+Pillow==11.3.0
+setuptools==80.9.0
+wrapt==1.16.0
+inflate64==1.0.4

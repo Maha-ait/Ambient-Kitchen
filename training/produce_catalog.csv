@@ -1,0 +1,72 @@
+label,english_name,aliases,category,edible_part,origin
+bottle_gourd,Bottle gourd,Lauki|Doodhi,gourd,fruit,user_table
+karela,Bitter gourd,Karela,gourd,fruit,user_table
+ridge_gourd,Ridge gourd,Turai|Peerkangai,gourd,fruit,user_table
+parwal,Pointed gourd,Parwal,gourd,fruit,user_table
+ivy_gourd,Ivy gourd,Tindora|Kundru,gourd,fruit,user_table
+ash_gourd,Ash gourd,Petha|Neer Poosanikai|Wax gourd,gourd,fruit,user_table
+apple_gourd,Apple gourd,Tinda,gourd,fruit,user_table
+snake_gourd,Snake gourd,Chichinda|Pudalangai,gourd,fruit,user_table
+sponge_gourd,Sponge gourd,Nenua|Gilki,gourd,fruit,user_table
+pumpkin,Pumpkin,Kaddu,gourd,fruit,user_table
+potato,Potato,Aloo,root_tuber,tuber,user_table
+radish,Radish,Mooli,root_tuber,root,user_table
+carrot,Carrot,Gajar,root_tuber,root,user_table
+sweet_potato,Sweet potato,Shakarkandi,root_tuber,tuber,user_table
+taro_root,Taro root,Arbi|Seppankizhangu,root_tuber,corm,user_table
+elephant_foot_yam,Elephant foot yam,Suran|Jimikand,root_tuber,corm,user_table
+turnip,Turnip,Shalgam,root_tuber,root,user_table
+beetroot,Beetroot,Chukandar,root_tuber,root,user_table
+bhindi,Okra,Bhindi|Ladies finger,bean_pod_stalk,pod,user_table
+green_peas,Green peas,Matar,bean_pod_stalk,pod_and_seed,user_table
+drumstick,Drumstick,Sahjan|Murungakkai|Moringa pod,bean_pod_stalk,pod,user_table
+french_beans,French beans,Faras Bi|Green beans,bean_pod_stalk,pod,user_table
+cluster_beans,Cluster beans,Gawar Phali|Guar,bean_pod_stalk,pod,user_table
+yardlong_beans,Yardlong beans,Lobia|Bora,bean_pod_stalk,pod,user_table
+tomato,Tomato,Tamatar,nightshade_crucifer,fruit,user_table
+eggplant,Eggplant,Baingan|Brinjal,nightshade_crucifer,fruit,user_table
+green_chili,Green chili,Hari Mirch,nightshade_crucifer,fruit,user_table
+bell_pepper,Bell pepper,Shimla Mirch|Capsicum,nightshade_crucifer,fruit,user_table
+cauliflower,Cauliflower,Gobi,nightshade_crucifer,flower_head,user_table
+cabbage,Cabbage,Patta Gobi,nightshade_crucifer,leaf_head,user_table
+spinach,Spinach,Palak,leafy_green,leaves,user_table
+fenugreek_leaves,Fenugreek leaves,Methi,leafy_green,leaves,user_table
+mustard_greens,Mustard greens,Sarson,leafy_green,leaves,user_table
+amaranth_leaves,Amaranth leaves,Chaulai|Thotakura,leafy_green,leaves,user_table
+bathua,Bathua,Pigweed|Chenopodium album|Lambs quarters,leafy_green,leaves,user_table
+malabar_spinach,Malabar spinach,Poi Saag,leafy_green,leaves,user_table
+mango,Mango,Aam,tropical_fruit,fruit,user_table
+banana,Banana,Kela,tropical_fruit,fruit,user_table
+papaya,Papaya,Papita,tropical_fruit,fruit,user_table
+guava,Guava,Amrood,tropical_fruit,fruit,user_table
+pomegranate,Pomegranate,Anar,tropical_fruit,fruit,user_table
+sapodilla,Sapodilla,Chikoo|Sapota,tropical_fruit,fruit,user_table
+jackfruit,Jackfruit,Kathal|Chakka,tropical_fruit,fruit,user_table
+custard_apple,Custard apple,Sitaphal|Sweetsop,tropical_fruit,fruit,user_table
+pineapple,Pineapple,Ananas,tropical_fruit,fruit,user_table
+grapes,Grapes,Angoor,berry_stone_vine,fruit,user_table
+java_plum,Java plum,Jamun|Njaval,berry_stone_vine,fruit,user_table
+indian_gooseberry,Indian gooseberry,Amla|Phyllanthus emblica,berry_stone_vine,fruit,user_table
+indian_jujube,Indian jujube,Ber|Ziziphus mauritiana,berry_stone_vine,fruit,user_table
+lychee,Lychee,Litchi,berry_stone_vine,fruit,user_table
+mulberry,Mulberry,Shahtoot,berry_stone_vine,fruit,user_table
+phalsa,Phalsa,Falsa|Grewia asiatica,berry_stone_vine,fruit,user_table
+sweet_lime,Sweet lime,Mosambi,citrus_melon,fruit,user_table
+orange,Orange,Santra|Kinnu|Mandarin,citrus_melon,fruit,user_table
+lemon_lime,Lemon or lime,Nimbu,citrus_melon,fruit,user_table
+pomelo,Pomelo,Chakotara,citrus_melon,fruit,user_table
+watermelon,Watermelon,Tarbooz,citrus_melon,fruit,user_table
+muskmelon,Muskmelon,Kharbooza|Cantaloupe,citrus_melon,fruit,user_table
+apple,Apple,Seb,orchard_fruit,fruit,user_table
+pear,Pear,Nashpati|Babugosha,orchard_fruit,fruit,user_table
+plum,Plum,Aloo Bukhara,orchard_fruit,fruit,user_table
+peach,Peach,Aadoo,orchard_fruit,fruit,user_table
+fig,Fig,Anjeer,orchard_fruit,fruit_fresh_or_dried,user_table
+ice_apple,Ice apple,Nungu|Taad Gola,regional_fruit,fruit_and_endosperm,user_table
+bael,Bael,Bel|Aegle marmelos,regional_fruit,fruit,user_confirmed_split
+wood_apple,Wood apple,Limonia acidissima,regional_fruit,fruit,user_confirmed_split
+kokum,Kokum,Garcinia indica,regional_fruit,fruit_fresh_or_dried,user_table
+star_fruit,Star fruit,Kamrakh|Carambola,regional_fruit,fruit,user_table
+red_onion,Red onion,Onion|Pyaaz,aromatic,bulb,retained_and_user_prose
+garlic,Garlic,Lahsun,aromatic,bulb,user_prose
+ginger,Ginger,Adrak,aromatic,rhizome,user_prose

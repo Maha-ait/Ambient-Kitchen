@@ -1,0 +1,72 @@
+OFFLINE RETAIL SCANNER — ANDROID DEVELOPER INSTALLER
+
+Double-click OfflineRetailScanner-Setup.exe on D:.
+No Android Studio, Java, Python, internet connection or model ZIP is needed.
+The trained produce model and USB tools are already embedded in the executable.
+
+1. Connect one unlocked Android 8.0+ phone with a USB data cable.
+2. On the phone, enable Developer options and USB debugging.
+   Usually: Settings > About phone > tap Build number seven times.
+3. Click "Install and open scanner" in the Windows installer.
+4. Accept the phone's "Allow USB debugging" prompt. Some phones also ask
+   for permission to install over USB. Allow Camera access when requested.
+
+Windows cannot enable Developer options or approve these phone prompts for you.
+If the phone requires a manufacturer USB driver, install that driver separately;
+this installer does not change Windows drivers or registry settings.
+
+All extracted app files, temporary files and installer logs are placed beside
+the executable in D:\...\OfflineRetailScanner\. The installer refuses to run
+from C: or any other drive. It reads an existing Windows Android debugging key
+for USB authorization, and refuses to start ADB if that key does not exist;
+it will not generate a debugging key in the C: user profile. In that case,
+copy the extracted OfflineRetailScanner.apk to the phone and open it there.
+The isolated ADB server uses port 5047 and is stopped after installation.
+
+The APK is signed with the existing developer key. Upgrades retain local scans.
+An app already installed with a different signing key cannot be overwritten.
+The installer does not uninstall an app or erase its saved database.
+
+SAVED SCANS
+App version: 1.3 (developer build).
+Tap "Saved scans" beside "Dashboard address" on the scanner screen.
+The history shows labels/barcodes, confidence, scan time and delivery status.
+Tap Details to expand a record's event ID and JSON. Use Older/Newer to browse
+all saved records in pages of 100. Back to scanner returns to the camera.
+Records are stored on the phone in the app's private Room/SQLite database,
+retail-scans.db (normally /data/user/0/in.offline.retailscanner/databases/).
+Camera photos are not saved. The history reads the existing database without
+changing its schema or deleting records.
+
+BUNDLED MODEL
+The bundled model supports 56 produce classes, including orange, apple, banana,
+bhindi, guava, karela, parwal, potato, red_onion and tomato.
+The complete list is in produce_labels.txt; allowed_labels.json is the exact
+56-class whitelist. Fifteen requested classes still need sufficient photos.
+unknown_non_food is trained as a rejection class and is never whitelisted.
+The global top prediction must be a whitelisted label with confidence >0.60.
+Barcode recognition, image classification and saved scan history work offline.
+For laptop delivery, set the laptop's local WebSocket address in the app;
+phone and laptop must be on the same local network. The server must ACK events.
+
+This is a development model trained on attributed public datasets. It is not
+validated against your shop's produce, lighting or non-food objects. See the
+embedded training-report.json for measured held-out results and limitations.
+The selected FP16 model scored 96.72% on 1,585 held-out public photos. This is
+not a guarantee of accuracy in your shop. Orange was recognized in 34 of 40
+orange test photos before the confidence threshold was applied.
+An unseen non-food item can still receive a high produce confidence; a whitelist
+and softmax threshold alone do not guarantee rejection of every unknown image.
+Desktop timing does not establish phone latency. No phone benchmark is claimed.
+
+KNOWN GRAPE LIMITATION
+The current model can confuse one/few individual green grapes with lemon/lime.
+The grape training class contains mostly bunch/cluster views. A controlled
+public-photo crop diagnostic reproduced a wrong lemon/lime prediction at 91%.
+Showing a bunch provides more context as a temporary workaround. Recognition
+of individual berries needs targeted training data and validation. Version 1.3
+adds database access; it retains the same model and acceptance threshold.
+
+DATA_SOURCES.md and USB-tool NOTICE.txt are included in the extracted folder.
+"/verify" checks embedded checksums and the USB-tool version without installing
+an app, starting an ADB server or opening the scanner.

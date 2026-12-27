@@ -1,0 +1,52 @@
+[
+  {
+    "fixture": "orange.png",
+    "expected_label": "orange",
+    "host_confidence": 0.9698731303215027,
+    "source": {
+      "source": "FruitNet",
+      "entry": "Bad Quality_Fruits/Orange_Bad/IMG_20190923_175648.jpg",
+      "label": "orange",
+      "source_url": "https://data.mendeley.com/datasets/b6fftwbr2v/2",
+      "download_url": "https://data.mendeley.com/public-files/datasets/b6fftwbr2v/files/532e56bf-d855-4afd-86fd-2c8c425eb32c/file_downloaded",
+      "license": "CC-BY-4.0",
+      "author": "Kailas Patil; Vishal Meshram",
+      "label_status": "dataset_label",
+      "group": "FruitNet:orange",
+      "original_sha256": "33f40167ab679628b62585881341850768f5b27cb134fe74a7b36385eb2eacf2",
+      "sha256": "cdb0d61489756991236f5cc7233f4929034a462947d22412bd504783fad34028",
+      "file": "images/orange/33f40167ab679628b62585881341850768f5b27cb134fe74a7b36385eb2eacf2.jpg",
+      "absolute_file": "D:\\kitchen_v1\\installer-work\\expanded\\images\\orange\\33f40167ab679628b62585881341850768f5b27cb134fe74a7b36385eb2eacf2.jpg",
+      "dhash": 9296400928933634,
+      "capture_group": "FruitNet:20190923:1756",
+      "split_group": "c4cfe45948c2c8792add45bd1d006f6354cf14d504c8332d543060ec0e1f776b"
+    },
+    "note": "Training-photo regression fixture, not an independent accuracy test."
+  },
+  {
+    "fixture": "unknown_non_food.png",
+    "expected_label": "unknown_non_food",
+    "host_confidence": 0.992973804473877,
+    "source": {
+      "source": "OpenImages",
+      "entry": "c4f39f3bd2e64016",
+      "label": "unknown_non_food",
+      "source_url": "https://www.flickr.com/photos/janitors/14639498630",
+      "download_url": "https://farm7.staticflickr.com/3839/14639498630_df459c0743_o.jpg",
+      "author": "K\u0101rlis Dambr\u0101ns",
+      "license": "CC-BY-2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "label_status": "dataset_label",
+      "capture_group": "OpenImages:https://www.flickr.com/people/janitors/",
+      "group": "OpenImages:c4f39f3bd2e64016",
+      "transforms": "Previously cropped to the human-annotated non-food box; RGB JPEG resized to <=512px.",
+      "original_sha256": "2803d4f1ae5fdec386f77d8f01f29022c4619468ef6465f8ac68d81f22f45470",
+      "sha256": "828b593ae2403a302bc2d79666a9350e39faa7c1bf8949c45db4d92ba8ed772b",
+      "file": "images/unknown_non_food/2803d4f1ae5fdec386f77d8f01f29022c4619468ef6465f8ac68d81f22f45470.jpg",
+      "absolute_file": "D:\\kitchen_v1\\installer-work\\expanded\\images\\unknown_non_food\\2803d4f1ae5fdec386f77d8f01f29022c4619468ef6465f8ac68d81f22f45470.jpg",
+      "dhash": 139050614784,
+      "split_group": "c4cfe45948c2c8792add45bd1d006f6354cf14d504c8332d543060ec0e1f776b"
+    },
+    "note": "Training-photo regression fixture, not an independent accuracy test."
+  }
+]

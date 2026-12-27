@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="#101613">
+    <androidx.camera.view.PreviewView android:id="@+id/preview"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+    <in.offline.retailscanner.ui.ReticleView android:id="@+id/reticle"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp" android:background="#CC101613">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/app_title" android:textColor="#FFFFFF" android:textSize="22sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/aim_hint" android:textColor="#CBE2D3" android:textSize="16sp" />
+        <TextView android:id="@+id/connection" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="#CBE2D3" android:textSize="14sp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:padding="20dp" android:orientation="vertical"
+        android:background="#E6101613">
+        <TextView android:id="@+id/result" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/waiting"
+            android:textSize="19sp" android:textColor="#FFFFFF" android:accessibilityLiveRegion="polite" />
+        <TextView android:id="@+id/status" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="#CBE2D3" android:textSize="14sp" />
+        <Button android:id="@+id/permission" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/camera_permission" android:visibility="gone" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="8dp">
+            <Button android:id="@+id/dashboard" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/dashboard" />
+            <Button android:id="@+id/saved_scans" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:minHeight="48dp"
+                android:layout_marginStart="8dp" android:text="@string/saved_scans" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
